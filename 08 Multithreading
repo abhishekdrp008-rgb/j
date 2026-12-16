@@ -1,0 +1,30 @@
+class Main {
+public static void main(String[] args) {
+new MyThread();
+for (int i = 0; i < 5; i++) {
+System.out.println("Parent " + i);
+}
+}
+}
+class MyThread extends Thread {
+MyThread() {
+super("Child");
+start();
+}
+public void run() {
+for (int i = 0; i < 5; i++) {
+System.out.println("Child " + i);
+}
+}
+}
+SAMPLE OUTPUT (one possible order)
+Parent 0
+Child 0
+Parent 1
+Child 1
+Parent 2
+Child 2
+Parent 3
+Child 3
+Parent 4
+Child 4

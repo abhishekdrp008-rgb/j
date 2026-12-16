@@ -1,0 +1,20 @@
+package mypack;
+public class Message {
+public void display() {
+System.out.println("Hello from mypack");
+}
+}
+FILE 2 / Main.java
+// File: Main.java
+import mypack.Message;
+class Main {
+public static void main(String[] args) {
+Message m = new Message();
+m.display();
+}
+}
+COMPILE AND RUN
+javac mypack/Message.java Main.java
+java Main
+SAMPLE OUTPUT
+Hello from mypack

@@ -1,0 +1,30 @@
+import java.util.Scanner;
+class DivisionByZero extends Exception {
+DivisionByZero(String msg) {
+super(msg);
+}
+}
+class Main {
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+System.out.print("Enter two integers: ");
+int a = sc.nextInt();
+int b = sc.nextInt();
+try {
+if (b == 0)
+throw new DivisionByZero("Cannot divide by zero");
+System.out.println("Result: " + a / b);
+} catch (DivisionByZero e) {
+System.out.println(e.getMessage());
+} finally {
+System.out.println("Finally executed");
+}
+}
+}
+SAMPLE OUTPUT
+Enter two integers: 10 0
+Cannot divide by zero
+Finally executed
+Enter two integers: 10 2
+Result: 5
+Finally executed

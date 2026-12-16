@@ -1,0 +1,21 @@
+import java.util.Scanner;
+class Main {
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+System.out.print("Enter three marks: ");
+String s1 = sc.next();
+String s2 = sc.next();
+String s3 = sc.next();
+Integer a = Integer.valueOf(s1);
+Integer b = Integer.valueOf(s2);
+Integer c = Integer.valueOf(s3);
+Integer total = a + b + c;
+Double avg = total / 3.0;
+System.out.println("Total: " + total);
+System.out.println("Average: " + avg);
+}
+}
+SAMPLE OUTPUT
+Enter three marks: 80 90 85
+Total: 255
+Average: 85.0
